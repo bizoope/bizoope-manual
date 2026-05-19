@@ -1,1 +1,0 @@
-const e=JSON.parse('{"key":"v-0edd7595","path":"/query_history.html","title":"\u5206\u6790\u5C65\u6B74","lang":"ja","frontmatter":{},"excerpt":"","headers":[{"level":2,"title":"\u64CD\u4F5C\u65B9\u6CD5","slug":"\u64CD\u4F5C\u65B9\u6CD5","children":[]}],"git":{"updatedTime":1778221303000},"filePathRelative":"query_history.md"}');export{e as data};

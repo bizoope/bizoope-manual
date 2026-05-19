@@ -1,0 +1,6 @@
+ログインID	氏名	所属	メールアドレス	契約開始日	契約終了日	備考	権限	ホールディングス	サービス名	MOUSE_IDPOS	MOUSE_POS	POSメーカーコード	POS取引先コード	自社商品のみ	参照可能企業	MOUSE分類階層名	MOUSE指定分類名	POS分類階層名	POS指定分類名
+test_admin	管理者ユーザー	本社	test_admin@example.com	2026-04-14	2026-12-31	管理者	管理者	TRUE	idpos,mouse,frog,pos	TRUE	TRUE			FALSE					
+test_upload	テストユーザー	本社	test_upload@example.com	2026-01-01	2026-12-31	一般ユーザー	一般	TRUE	idpos,mouse,frog,pos	TRUE	TRUE			FALSE	企業A	大分類	農産,水産		
+test_upload	テストユーザー	本社	test_upload@example.com	2026-01-01	2026-12-31	一般ユーザー	一般	TRUE	idpos,mouse,frog,pos	TRUE	TRUE		 	FALSE	drg企業	中分類	ビタミン剤	中分類	ビタミン剤
+test_upload	テストユーザー	本社	test_upload@example.com	2026-01-01	2026-12-31	一般ユーザー	一般	TRUE	idpos,mouse,frog,pos	TRUE	TRUE		 	FALSE	drg_test企業				
+test_upload2	POSユーザー	本社	test_upload2@excample.com	2026-04-14	2026-12-31	POSのみ	本部	FALSE	pos				S001,S002,S003,S004,S005	TRUE	企業A			小分類	野菜,非食野菜
