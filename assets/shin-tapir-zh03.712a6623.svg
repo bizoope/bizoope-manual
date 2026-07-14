@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%" style="font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif; background-color: #ffffff;">
+    <rect width="800" height="800" fill="#ffffff" />
+
+    <circle cx="400" cy="280" r="220" fill="#f9e79f" opacity="0.6" stroke="#f1c40f" stroke-width="2" />
+    <circle cx="400" cy="520" r="220" fill="#aed6f1" opacity="0.6" stroke="#3498db" stroke-width="2" />
+    <circle cx="280" cy="400" r="220" fill="#a2d9ce" opacity="0.6" stroke="#1abc9c" stroke-width="2" />
+    <circle cx="520" cy="400" r="220" fill="#f5b7b1" opacity="0.6" stroke="#e74c3c" stroke-width="2" />
+
+    <text x="400" y="140" text-anchor="middle" font-size="24" font-weight="bold" fill="#333333">勘と経験</text>
+
+    <text x="400" y="680" text-anchor="middle" font-size="24" font-weight="bold" fill="#333333">データ</text>
+
+    <text x="120" y="395" text-anchor="middle" font-size="22" font-weight="bold" fill="#333333">買い手の都合</text>
+    <text x="120" y="425" text-anchor="middle" font-size="18" fill="#555555">（多勢）</text>
+
+    <text x="680" y="395" text-anchor="middle" font-size="22" font-weight="bold" fill="#333333">売り手の都合</text>
+    <text x="680" y="425" text-anchor="middle" font-size="18" fill="#555555">（無勢）</text>
+
+    <text x="400" y="375" text-anchor="middle" font-size="46" font-weight="900" fill="#c0392b" letter-spacing="4">調和</text>
+    <text x="400" y="420" text-anchor="middle" font-size="18" font-weight="bold" fill="#333333">「ニーズの見える化」</text>
+    <text x="400" y="450" text-anchor="middle" font-size="16" font-weight="bold" fill="#333333">（シン・Tapir−1.0）</text>
+</svg>
